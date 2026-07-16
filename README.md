@@ -1,5 +1,5 @@
-## Custom string.h Library (s21_string)  
-##### *An academic implementation of the standard <string.h> library in C11, extended with custom formatting engines (sprintf and sscanf) and utility functions inspired by higher-level string classes.*
+## Custom `string.h` Library (s21_string)  
+##### *An academic implementation of the standard `<string.h>` library in C11, extended with custom formatting engines (`sprintf` and `sscanf`) and utility functions inspired by higher-level string classes.*
 ------------------------------
 ## 📖 Project Overview
 This project is focused on low-level memory control and procedural algorithms. By rewriting these standard functions from scratch without using any existing string processing libraries, the codebase demonstrates a firm grasp of pointer arithmetic, memory blocks, buffer management, and tokenization.  
@@ -17,7 +17,7 @@ This project is focused on low-level memory control and procedural algorithms. B
 * Environment Base: Built against the POSIX.1-2017 specification without legacy/obsolete constructs.
 * Code Style: Strictly adheres to the Google C++ Style Guide rules adapted for C.
 * Design Philosophy: Structured programming principles ensuring modularity and zero code duplication.
-* Prefixing: Every custom function is explicitly isolated using the s21_ prefix.
+* Prefixing: Every custom function is explicitly isolated using the `s21_` prefix.
 
 ## 2. Core Features
 
@@ -28,7 +28,7 @@ This project is focused on low-level memory control and procedural algorithms. B
 * Tokenization: `s21_strtok`
 * System Diagnostics: `s21_strerror` (uses isolated, macro-controlled hardcoded error lookups for Linux and macOS systems without referencing prohibited standard lists like sys_errlist).
 
-## Format Engines (sprintf & sscanf) (Parts 2, 3, & 4)
+## Format Engines (`sprintf` & `sscanf`) (Parts 2, 3, & 4)
 Custom text parser arrays replicating input/output streaming behavior matching the standard prototypes:
 * Specifiers: `c`, `d`, `f`, `s`, `u`, `%`, `g`, `G`, `e`, `E`, `x`, `X`, `o`, `p`, `n`
 * Flags: `-`, `+`,` `(space), `#`, `0`
