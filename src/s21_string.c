@@ -32,7 +32,7 @@ void *s21_memcpy (void *dest, const void *src, size_t n) {
 
 void *s21_memset (void *str, int c, size_t n) {
     unsigned char *a = str;
-    for (size_t i = 0; i<n;) {
+    for (size_t i = 0; i<n; i++) {
         a[i] = (unsigned char)c;
     }
 }
