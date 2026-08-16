@@ -47,20 +47,27 @@ size_t s21_strlen (const char *str) {
 
 char *s21_strtok (char *str, const char *delim) {
     char *start_p = str;
-    char *curr_p;
+    static char *curr_p;
+    const char *del_p = delim;
+    const char *del_p2 = del_p;
     if(str == NULL){
         start_p = curr_p;
     }
     char *p = start_p;
-    char *del_p = delim;
-    for (;*p != '\0'; p++) {
+    
+    for (; *start_p != '\0'; start_p++) {
+        del_p = del_p2;
         for (; *del_p !='\0'; del_p++) {
-            if (*p == *del_p) {
-                *p = '\0';
-                curr_p = p+1;
-                return start_p;
+            if (*start_p == *del_p) {
+                *start_p = '\0';  
+                curr_p = start_p+1;
+                return p;
+            }
+            if (*(start_p+1) == '\0') {
+                curr_p = start_p+1;
+                return p;
             }
         }
     }
-    return start_p;
+    return NULL;
 }
